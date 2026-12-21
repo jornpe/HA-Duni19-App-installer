@@ -19,4 +19,4 @@ options:
   development: false
 schema:
   development: bool
-image: ghcr.io/jornpe/ha-duni19-app/ha-app
+image: gitea.jphomelab.no/jornpe/duni19
