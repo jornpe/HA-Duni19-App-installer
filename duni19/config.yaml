@@ -1,7 +1,7 @@
 name: Duni19
 slug: duni19
 description: Animated house and lighting controls
-version: '1.5.0'
+version: '1.6.0'
 arch: [amd64, aarch64]
 startup: application
 boot: auto
